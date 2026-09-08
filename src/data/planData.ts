@@ -19,7 +19,7 @@ export const planSteps: PlanStep[] = [
     metrics: [
       { label: { en: 'Sub price', fr: 'Prix abonnement' }, value: { en: '$4.99 CAD/mo', fr: '4,99 $/mois' } },
       { label: { en: 'Monthly infra', fr: 'Infra mensuelle' }, value: { en: '~$285–310 CAD', fr: '~285–310 $ CAD' }, highlight: true },
-      { label: { en: 'Timeline', fr: 'Échéancier' }, value: { en: 'Jul – Nov 2026', fr: 'Juil. – nov. 2026' }, highlight: true },
+      { label: { en: 'Timeline', fr: 'Échéancier' }, value: { en: 'Sep 2026 – Jan 2027', fr: 'Sept. 2026 – janv. 2027' }, highlight: true },
       { label: { en: 'Stripe fee', fr: 'Frais Stripe' }, value: { en: '~3.6% + $0.30', fr: '~3,6 % + 0,30 $' } },
     ],
     blocks: [
@@ -244,24 +244,24 @@ export const planSteps: PlanStep[] = [
     icon: '📅',
     title: { en: 'Timeline', fr: 'Échéancier' },
     subtitle: {
-      en: 'Late July 2026 – early November 2026',
-      fr: 'Fin juillet 2026 – début novembre 2026',
+      en: 'Late September 2026 – early January 2027',
+      fr: 'Fin septembre 2026 – début janvier 2027',
     },
-    eta: { en: 'Late Jul – early Nov (+2 week buffer)', fr: 'Fin juil. – début nov. (+2 sem. tampon)' },
+    eta: { en: 'Late Sep – early Jan (+2 week buffer)', fr: 'Fin sept. – début janv. (+2 sem. tampon)' },
     subSteps: [
       {
         id: 'phase-0',
         title: { en: 'Phase 0: Setup', fr: 'Phase 0 : Configuration' },
-        eta: { en: 'Late Jul – early Aug 2026', fr: 'Fin juil. – début août 2026' },
+        eta: { en: 'Late Sep – early Oct 2026', fr: 'Fin sept. – début oct. 2026' },
         description: {
-          en: 'Kickoff in the last week of July — Stripe KYC, AWS, Terraform, CI',
-          fr: 'Lancement la dernière semaine de juillet — KYC Stripe, AWS, Terraform, CI',
+          en: 'Kickoff in the last two weeks of September — Stripe KYC, AWS, Terraform, CI',
+          fr: 'Lancement les deux dernières semaines de septembre — KYC Stripe, AWS, Terraform, CI',
         },
       },
       {
         id: 'phase-1',
         title: { en: 'Phase 1: Core API', fr: 'Phase 1 : API principale' },
-        eta: { en: 'Early – mid Aug 2026', fr: 'Début – mi-août 2026' },
+        eta: { en: 'Early – mid Oct 2026', fr: 'Début – mi-octobre 2026' },
         description: {
           en: 'Domain model, auth, Stripe, CDN tokens, WP bridge',
           fr: 'Modèle de domaine, auth, Stripe, jetons CDN, pont WP',
@@ -270,7 +270,7 @@ export const planSteps: PlanStep[] = [
       {
         id: 'phase-2',
         title: { en: 'Phase 2: Portal + Admin', fr: 'Phase 2 : Portail + Admin' },
-        eta: { en: 'Mid Aug – late Sep 2026', fr: 'Mi-août – fin sept. 2026' },
+        eta: { en: 'Mid Oct – late Nov 2026', fr: 'Mi-oct. – fin nov. 2026' },
         description: {
           en: 'Next.js portal, admin dashboard, transactional emails',
           fr: 'Portail Next.js, tableau de bord admin, courriels transactionnels',
@@ -279,7 +279,7 @@ export const planSteps: PlanStep[] = [
       {
         id: 'phase-3',
         title: { en: 'Phase 3: Hardening + Launch', fr: 'Phase 3 : Durcissement + Lancement' },
-        eta: { en: 'Late Sep – late Oct 2026', fr: 'Fin sept. – fin oct. 2026' },
+        eta: { en: 'Late Nov – late Dec 2026', fr: 'Fin nov. – fin déc. 2026' },
         description: {
           en: 'Load tests, security scans, monitoring, production cutover',
           fr: 'Tests de charge, scans sécurité, monitoring, bascule production',
@@ -288,7 +288,7 @@ export const planSteps: PlanStep[] = [
       {
         id: 'buffer',
         title: { en: 'Buffer', fr: 'Tampon' },
-        eta: { en: '+2 weeks (early Nov 2026)', fr: '+2 semaines (début nov. 2026)' },
+        eta: { en: '+2 weeks (early Jan 2027)', fr: '+2 semaines (début janv. 2027)' },
         description: {
           en: 'Contingency for surprises, blockers, or scope adjustments during development',
           fr: 'Marge pour imprévus, blocages ou ajustements de portée pendant le développement',
@@ -299,8 +299,8 @@ export const planSteps: PlanStep[] = [
       {
         type: 'text',
         content: {
-          en: 'Development kicks off in the last week of July 2026. A 2-week buffer at the end absorbs surprises or unexpected blockers without compressing quality.',
-          fr: 'Le développement débute la dernière semaine de juillet 2026. Un tampon de 2 semaines en fin de projet absorbe les imprévus ou blocages sans compromettre la qualité.',
+          en: 'Development kicks off in the last two weeks of September 2026. A 2-week buffer at the end absorbs surprises or unexpected blockers without compressing quality.',
+          fr: 'Le développement débute les deux dernières semaines de septembre 2026. Un tampon de 2 semaines en fin de projet absorbe les imprévus ou blocages sans compromettre la qualité.',
         },
       },
       {
@@ -314,35 +314,35 @@ export const planSteps: PlanStep[] = [
           {
             cells: [
               { en: 'Phase 0: Setup', fr: 'Phase 0 : Configuration' },
-              { en: 'Late Jul – early Aug 2026', fr: 'Fin juil. – début août 2026' },
+              { en: 'Late Sep – early Oct 2026', fr: 'Fin sept. – début oct. 2026' },
               { en: 'Stripe KYC, AWS setup, GitHub repo, Terraform base, CI skeleton, Stripe test mode', fr: 'KYC Stripe, config AWS, dépôt GitHub, base Terraform, CI, mode test Stripe' },
             ],
           },
           {
             cells: [
               { en: 'Phase 1: Core API', fr: 'Phase 1 : API principale' },
-              { en: 'Early – mid Aug 2026', fr: 'Début – mi-août 2026' },
+              { en: 'Early – mid Oct 2026', fr: 'Début – mi-octobre 2026' },
               { en: 'Prisma schema, Auth (JWT), Stripe Checkout, Webhooks, 5centsCDN tokens, WP JIT migration', fr: 'Schéma Prisma, Auth (JWT), Stripe Checkout, Webhooks, jetons 5centsCDN, migration JIT WP' },
             ],
           },
           {
             cells: [
               { en: 'Phase 2: Portal + Admin', fr: 'Phase 2 : Portail + Admin' },
-              { en: 'Mid Aug – late Sep 2026', fr: 'Mi-août – fin sept. 2026' },
+              { en: 'Mid Oct – late Nov 2026', fr: 'Mi-oct. – fin nov. 2026' },
               { en: 'Next.js portal, Admin dashboard, 10 email templates (FR-CA + EN-CA)', fr: 'Portail Next.js, tableau de bord admin, 10 modèles courriel (FR-CA + EN-CA)' },
             ],
           },
           {
             cells: [
               { en: 'Phase 3: Hardening + Launch', fr: 'Phase 3 : Durcissement + Lancement' },
-              { en: 'Late Sep – late Oct 2026', fr: 'Fin sept. – fin oct. 2026' },
+              { en: 'Late Nov – late Dec 2026', fr: 'Fin nov. – fin déc. 2026' },
               { en: 'k6 load test, OWASP ZAP, Snyk, PagerDuty alarms, staging→prod cutover, migration emails', fr: 'Test charge k6, OWASP ZAP, Snyk, alarmes PagerDuty, bascule staging→prod, courriels migration' },
             ],
           },
           {
             cells: [
               { en: 'Buffer', fr: 'Tampon' },
-              { en: '+2 weeks (early Nov 2026)', fr: '+2 semaines (début nov. 2026)' },
+              { en: '+2 weeks (early Jan 2027)', fr: '+2 semaines (début janv. 2027)' },
               { en: 'Contingency for surprises, blockers, or last-minute fixes before handoff', fr: 'Marge pour imprévus, blocages ou correctifs de dernière minute avant la livraison' },
             ],
           },

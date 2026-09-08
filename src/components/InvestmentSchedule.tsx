@@ -15,32 +15,32 @@ const payments: PaymentMilestone[] = [
   {
     id: 'A',
     amount: 10000,
-    month: { en: 'July 2026', fr: 'Juillet 2026' },
-    timing: { en: 'Last 2 weeks of July', fr: '2 dernières semaines de juillet' },
-  },
-  {
-    id: 'B',
-    amount: 5000,
-    month: { en: 'August 2026', fr: 'Août 2026' },
-    timing: { en: 'Last 2 weeks of August', fr: '2 dernières semaines d\'août' },
-  },
-  {
-    id: 'C',
-    amount: 7500,
     month: { en: 'September 2026', fr: 'Septembre 2026' },
     timing: { en: 'Last 2 weeks of September', fr: '2 dernières semaines de septembre' },
   },
   {
-    id: 'D',
-    amount: 7500,
+    id: 'B',
+    amount: 5000,
     month: { en: 'October 2026', fr: 'Octobre 2026' },
     timing: { en: 'Last 2 weeks of October', fr: '2 dernières semaines d\'octobre' },
   },
   {
-    id: 'E',
-    amount: 5000,
+    id: 'C',
+    amount: 7500,
     month: { en: 'November 2026', fr: 'Novembre 2026' },
     timing: { en: 'Last 2 weeks of November', fr: '2 dernières semaines de novembre' },
+  },
+  {
+    id: 'D',
+    amount: 7500,
+    month: { en: 'December 2026', fr: 'Décembre 2026' },
+    timing: { en: 'Last 2 weeks of December', fr: '2 dernières semaines de décembre' },
+  },
+  {
+    id: 'E',
+    amount: 5000,
+    month: { en: 'January 2027', fr: 'Janvier 2027' },
+    timing: { en: 'Last 2 weeks of January', fr: '2 dernières semaines de janvier' },
   },
 ]
 
@@ -160,7 +160,7 @@ export function InvestmentSchedule() {
           </div>
           <div className="tool-card">
             <span className="tool-label">{t({ en: 'Duration', fr: 'Durée' })}</span>
-            <span className="tool-value">{t({ en: '~5 months', fr: '~5 mois' })}</span>
+            <span className="tool-value">{t({ en: '~4–5 months', fr: '~4–5 mois' })}</span>
           </div>
           <div className="tool-card">
             <span className="tool-label">{t({ en: 'Est. cost (CAD)', fr: 'Coût est. (CAD)' })}</span>
